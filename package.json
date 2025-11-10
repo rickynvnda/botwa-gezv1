@@ -1,7 +1,7 @@
 {
   "name": "wa-nat-bot",
-  "version": "1.0.0",
-  "description": "WhatsApp bot (Baileys) untuk VPS NAT dengan fitur antisharelink, antilongtext, share, kick, tag all",
+  "version": "1.0.1",
+  "description": "WhatsApp bot (Baileys) untuk VPS NAT dengan fitur antisharelink, antilongtext, share, kick, tag all. Menyediakan QR lewat HTTP.",
   "main": "index.js",
   "scripts": {
     "start": "node index.js"
@@ -12,7 +12,9 @@
     "@adiwajshing/baileys": "^4.0.0",
     "pino": "^8.0.0",
     "node-fetch": "^3.0.0",
-    "qrcode-terminal": "^0.12.0"
+    "qrcode-terminal": "^0.12.0",
+    "qrcode": "^1.5.1",
+    "express": "^4.18.2"
   },
   "engines": {
     "node": ">=16"
